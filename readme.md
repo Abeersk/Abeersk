@@ -252,19 +252,11 @@ I'm continuously investing in my technical growth through structured learning, e
 
 <div align="center">
 
-<!-- GitHub Stats -->
-<a href="https://github.com/Abeersk">
-  <img width="49%"
-    src="https://github-readme-stats.vercel.app/api?username=Abeersk&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
-    alt="Abeer's GitHub Statistics"/>
-</a>
 
-<!-- Top Languages -->
-<a href="https://github.com/Abeersk?tab=repositories">
-  <img width="49%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abeersk&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
-    alt="Most Used Languages"/>
-</a>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Abeersk&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Abeer's GitHub Statistics" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abeersk&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" height="180"/>
+</p>
 
 <br/><br/>
 
@@ -292,18 +284,6 @@ I'm continuously investing in my technical growth through structured learning, e
     srcset="https://raw.githubusercontent.com/Abeersk/Abeersk/output/pacman-contribution-graph.svg">
   <img alt="Pac-Man Contribution Graph"
     src="https://raw.githubusercontent.com/Abeersk/Abeersk/output/pacman-contribution-graph.svg"
-    width="100%">
-</picture>
-
-### Breakout
-
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Abeersk/Abeersk/output/breakout-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Abeersk/Abeersk/output/breakout-contribution-graph.svg">
-  <img alt="Breakout Contribution Graph"
-    src="https://raw.githubusercontent.com/Abeersk/Abeersk/output/breakout-contribution-graph.svg"
     width="100%">
 </picture>
 

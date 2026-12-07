@@ -22,7 +22,7 @@ jobs:
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
-          games: 'pacman,breakout'
+          games: 'pacman'
 
       - name: Publish Generated SVGs
         uses: crazy-max/ghaction-github-pages@v3.1.0
