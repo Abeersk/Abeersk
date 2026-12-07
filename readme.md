@@ -12,7 +12,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-00D9FF?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfolio-223.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github)](https://github.com/Abeersk)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](linkedin.com/in/abeer-shaikh-431087381/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/abeer-shaikh-431087381/)
 
 **AI Engineering · Full-Stack Development · Agentic AI · MCP · RAG · DevOps**
 
@@ -248,8 +248,6 @@ I'm continuously investing in my technical growth through structured learning, e
 ---
 
 
----
-
 ## GitHub Analytics
 
 <div align="center">
@@ -334,8 +332,7 @@ Always learning. Always building. Always improving.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00D9FF?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfolio-223.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Abeersk)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](linkedin.com/in/abeer-shaikh-431087381/)
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/abeer-shaikh-431087381/)
 <br/>
 
 **Turning ideas into intelligent solutions.**
