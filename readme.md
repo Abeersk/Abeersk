@@ -248,14 +248,14 @@ I'm continuously investing in my technical growth through structured learning, e
 ---
 
 
-## GitHub Analytics
+## 📊 GitHub Analytics
 
 <div align="center">
 
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Abeersk&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Abeer's GitHub Statistics" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abeersk&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" height="180"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=Abeersk&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Abeer's GitHub Statistics" height="180"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Abeersk&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" height="180"/>
 </p>
 
 <br/><br/>
